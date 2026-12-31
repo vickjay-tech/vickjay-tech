@@ -1,4 +1,4 @@
-# Hi there, I'm Victor 👋 🌍
+# Hi there, I'm Victor 
 
 ### Geomatics & Geospatial Engineering Student | Python & GeoAI Developer in the Making
 
