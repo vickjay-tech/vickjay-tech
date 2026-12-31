@@ -6,14 +6,14 @@ I am currently studying Geomatics and Geospatial Information Systems at **Dedan 
 
 ---
 
-### 🚀 Current Focus
-- 🐍 Mastering **Python fundamentals** for geospatial data analysis and coordinate geometry
-- 🛰️ Exploring **GIS, Remote Sensing, and Earth Observation** workflows
-- 🤖 Building toward a **GeoAI & Spatial Data Science** portfolio
+###  Current Focus
+-  Mastering **Python fundamentals** for geospatial data analysis and coordinate geometry
+-  Exploring **GIS, Remote Sensing, and Earth Observation** workflows
+-  Building toward a **GeoAI & Spatial Data Science** portfolio
 
 ---
 
-### 🛠️ Tech Stack & Tools
+###  Tech Stack & Tools
 ![Python](https://shields.io)
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
@@ -22,5 +22,5 @@ I am currently studying Geomatics and Geospatial Information Systems at **Dedan 
 
 ---
 
-### 📊 GitHub Activity
+###  GitHub Activity
 ![Victor's GitHub Stats](https://vercel.app)
