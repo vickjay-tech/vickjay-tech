@@ -13,7 +13,7 @@ I am currently studying Geomatics and Geospatial Information Systems at **Dedan 
 
 ---
 
-###  Tech Stack & Tools
+### Tech Stack & Tools
 ![Python](https://shields.io)
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
@@ -22,5 +22,5 @@ I am currently studying Geomatics and Geospatial Information Systems at **Dedan 
 
 ---
 
-###  GitHub Activity
+### GitHub Activity
 ![Victor's GitHub Stats](https://vercel.app)
